@@ -14,7 +14,6 @@ body{margin:0;background:#03291f;color:var(--cream);font-family:'Cormorant Garam
 button{font:inherit}
 .hidden{display:none!important}
 #stars{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.23;background-image:radial-gradient(1px 1px at 15% 22%,#fff 99%,transparent),radial-gradient(1px 1px at 76% 16%,#fff 99%,transparent),radial-gradient(1px 1px at 54% 71%,#fff 99%,transparent),radial-gradient(1px 1px at 89% 63%,#fff 99%,transparent),radial-gradient(1px 1px at 31% 84%,#fff 99%,transparent);background-size:230px 230px}
-
 /* Envelope intro */
 .intro{min-height:100svh;display:grid;place-items:center;position:relative;overflow:hidden;padding:30px 16px;background:radial-gradient(ellipse at 50% 42%,#17664d,#084634 54%,#03291f)}
 .intro:before,.intro:after{content:"";position:absolute;width:70vw;height:70vw;max-width:650px;max-height:650px;border:1px solid #d8a45e44;transform:rotate(45deg)}
@@ -39,8 +38,6 @@ button{font:inherit}
 .envelope.open .env-seal{opacity:0;transform:translateX(-50%) scale(.5)}
 .tap{color:#e6d6b7;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;animation:softPulse 2s infinite}
 @keyframes softPulse{50%{opacity:.45}}
-
-
 /* Refined envelope: sealed, angled, and with no lettering leaking through */
 .envelope{
   width:min(78vw,340px);
